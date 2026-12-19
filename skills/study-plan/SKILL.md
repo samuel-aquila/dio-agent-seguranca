@@ -51,7 +51,7 @@ Siga esta ordem e pare assim que tiver os módulos:
 
 3. **Se a página não abrir, não vier legível ou for uma Formação**, faça no máximo uma busca por `site:dio.me {tipo} {nome da experiência}` para encontrar a página certa. Se ainda assim não resolver, peça ao estudante para colar a lista de módulos ou enviar um print. Ele está com a trilha aberta, então é rápido e confiável. Nunca invente os módulos a partir do nome.
 
-> ℹ️ A contagem de "horas de conteúdo" costuma vir como `0` numa leitura direta, porque é um contador dinâmico da página. Não use esse `0`: o passo 4 explica como estimar a duração.
+> A contagem de "horas de conteúdo" costuma vir como `0` numa leitura direta, porque é um contador dinâmico da página. Não use esse `0`: o passo 4 explica como estimar a duração.
 
 ### 3. Monte o caminho
 

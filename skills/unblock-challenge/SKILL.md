@@ -39,7 +39,7 @@ Descubra onde o estudante travou e use a **escada de dicas**, começando pelo de
 
 Pare assim que o estudante destravar. O ideal é que ele resolva nos primeiros degraus.
 
-> ℹ️ **Detalhe do JavaScript na DIO:** nos Desafios de Código em JS, a DIO disponibiliza duas funções auxiliares globais:
+> **Detalhe do JavaScript na DIO:** nos Desafios de Código em JS, a DIO disponibiliza duas funções auxiliares globais:
 > - `gets`: lê uma linha de entrada (input) do usuário.
 > - `print`: imprime um texto de saída (output) e já pula uma linha (`\n`) automaticamente.
 >
