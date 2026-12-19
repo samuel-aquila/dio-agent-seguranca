@@ -124,6 +124,7 @@ dio-agent/
 │   └── knowledge/           O que o agente sabe (inclui security-basics.md)
 ├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
 ├── exemplos/                Código de laboratório para testar a skill de segurança
+├── images/                  Capturas da análise feita pelo agente
 └── docs/
     ├── glossary.md          Glossário de termos
     └── youcom-mcp.md        Como conectar a busca do You.com
@@ -163,6 +164,26 @@ Para testar: peça ao agente para analisar `exemplos/app_vulneravel.py`, aplique
 ### Melhoria escolhida
 
 Entre as ideias sugeridas no desafio, adotei o **formato padrão de análise**: toda avaliação sai no mesmo molde (vulnerabilidade, local, classificação, tríade afetada, impacto, probabilidade, severidade e correção). Assim o estudante compara casos diferentes com o mesmo critério, e a análise fica consistente de um uso para o outro.
+
+### Evidências
+
+Capturas de uma conversa real com o agente especializado, rodando o harness na pasta do projeto (mais detalhes em [`images/`](images)):
+
+**1. Análise do código vulnerável** — o agente carrega a skill e encontra o SQL Injection no `exemplos/app_vulneravel.py`:
+
+![Análise do código vulnerável](images/01-analise-codigo-vulneravel.png)
+
+**2. Classificação e formato padrão** — OWASP A03, CWE-89, MITRE ATT&CK T1190 e a análise no molde fixo de impacto, probabilidade e severidade:
+
+![Classificação e formato padrão](images/02-classificacao-e-formato-padrao.png)
+
+**3. O agente pergunta o contexto antes de agir** — diante de um servidor Ubuntu de laboratório, ele levanta o cenário antes de sugerir qualquer comando:
+
+![Agente pergunta o contexto](images/03-agente-pergunta-contexto.png)
+
+**4. Validação da correção** — nova análise confirmando que o SQL Injection foi mitigado no `exemplos/app_corrigido.py`:
+
+![Validação da correção](images/04-validacao-da-correcao.png)
 
 ---
 
